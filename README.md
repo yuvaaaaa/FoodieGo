@@ -1,4 +1,7 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+This is a [Next.js](https://nextjs.org) Frontend project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+
+## Preview :
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/3df926a3-e9e0-422b-8c91-49f4076f00ac" />
 
 ## Getting Started
 
